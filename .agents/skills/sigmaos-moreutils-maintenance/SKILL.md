@@ -1,6 +1,6 @@
 ---
 name: sigmaos-moreutils-maintenance
-description: Maintain SigmaOS-moreutils (system): Moreutils
+description: "Maintain SigmaOS-moreutils (system): Moreutils"
 ---
 
 # SigmaOS-moreutils Maintenance & Parity Skill
