@@ -3,7 +3,7 @@ name = "SigmaOS-moreutils"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS-moreutils — System Utilities component for SigmaOS."
+description = "moreutils multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
