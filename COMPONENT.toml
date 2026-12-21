@@ -3,7 +3,7 @@ name = "SigmaOS-moreutils"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Moreutils"
+description = "SigmaOS-moreutils — System Utilities component for SigmaOS."
 upstream = []
 
 [contract]
