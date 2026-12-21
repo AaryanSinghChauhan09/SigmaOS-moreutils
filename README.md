@@ -1,6 +1,6 @@
 # SigmaOS-moreutils
 
-- **Description:** Moreutils
+- **Description:** SigmaOS-moreutils — System Utilities component for SigmaOS.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~778 non-empty LOC
 - **Tests:** `tests/` present
