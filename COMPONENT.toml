@@ -7,7 +7,7 @@ description = "moreutils multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-moreutils"]
 depends_on = []
 
 [maturity]
