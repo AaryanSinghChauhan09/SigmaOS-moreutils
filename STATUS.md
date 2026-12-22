@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Moreutils
+- **Description:** moreutils multicall CLI - backend dispatch over system tools
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-moreutils` · Version `0.1.0` · Kind `system_utilities` · Category `System Utilities`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

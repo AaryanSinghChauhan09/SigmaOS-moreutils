@@ -1,6 +1,6 @@
 # SigmaOS-moreutils
 
-- **Description:** SigmaOS-moreutils — System Utilities component for SigmaOS.
+- **Description:** moreutils multicall CLI - backend dispatch over system tools
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~778 non-empty LOC
 - **Tests:** `tests/` present
