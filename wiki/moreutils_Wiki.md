@@ -4,7 +4,7 @@ Moreutils
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-moreutils`
 - **Maturity:** Implemented
 - **Language:** rust
 
